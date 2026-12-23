@@ -1,0 +1,83 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: #050505;
+  color: #f2f2f2;
+  font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.countdown {
+  display: flex;
+  gap: clamp(12px, 4vw, 48px);
+  text-align: center;
+}
+
+.countdown__unit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.countdown__value {
+  font-size: clamp(2.5rem, 12vw, 8rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown__label {
+  margin-top: clamp(6px, 1.5vw, 14px);
+  font-size: clamp(0.65rem, 2vw, 1rem);
+  font-weight: 400;
+  letter-spacing: 0.25em;
+  text-transform: lowercase;
+  color: rgba(242, 242, 242, 0.45);
+}
+
+.sound-hint {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  background: transparent;
+  border: none;
+  color: rgba(242, 242, 242, 0.3);
+  font: inherit;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: color 0.3s ease, opacity 0.3s ease;
+}
+
+.sound-hint:hover,
+.sound-hint:focus-visible {
+  color: rgba(242, 242, 242, 0.7);
+  outline: none;
+}
+
+.sound-hint[hidden] {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .countdown {
+    gap: 10px;
+  }
+}

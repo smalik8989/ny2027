@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>До Нового года</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="countdown" aria-live="polite">
+    <div class="countdown__unit">
+      <span class="countdown__value" id="days">00</span>
+      <span class="countdown__label">дней</span>
+    </div>
+    <div class="countdown__unit">
+      <span class="countdown__value" id="hours">00</span>
+      <span class="countdown__label">часов</span>
+    </div>
+    <div class="countdown__unit">
+      <span class="countdown__value" id="minutes">00</span>
+      <span class="countdown__label">минут</span>
+    </div>
+    <div class="countdown__unit">
+      <span class="countdown__value" id="seconds">00</span>
+      <span class="countdown__label">секунд</span>
+    </div>
+  </main>
+
+  <button type="button" id="soundUnlock" class="sound-hint">Нажмите, чтобы разрешить звук</button>
+
+  <audio id="newYearTrack" src="assets/audio/dinastiya.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
