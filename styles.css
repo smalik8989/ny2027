@@ -50,6 +50,16 @@ body {
   color: rgba(242, 242, 242, 0.45);
 }
 
+#fx {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 10;
+}
+
 .motto {
   position: fixed;
   left: 50%;
