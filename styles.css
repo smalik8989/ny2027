@@ -50,6 +50,18 @@ body {
   color: rgba(242, 242, 242, 0.45);
 }
 
+.motto {
+  position: fixed;
+  left: 50%;
+  bottom: 56px;
+  transform: translateX(-50%);
+  width: min(90vw, 640px);
+  text-align: center;
+  font-size: clamp(0.8rem, 2.5vw, 1.1rem);
+  letter-spacing: 0.05em;
+  color: rgba(242, 242, 242, 0.55);
+}
+
 .sound-hint {
   position: fixed;
   left: 50%;
