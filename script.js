@@ -288,6 +288,17 @@
     requestAnimationFrame(fxFrame);
   }
   window.__forceNewYearEffects = triggerNewYearEffects;
+  window.__fxDebug = function () {
+    if (!fxState) return { state: null };
+    return {
+      state: "active",
+      elapsed: Math.round(performance.now() - fxState.start),
+      confetti: fxState.confetti.length,
+      rockets: fxState.rockets.length,
+      parts: fxState.parts.length,
+      flames: fxState.flames.length
+    };
+  };
 
   function fxFrame(ts) {
     if (!fxState || !fxCtx) {
